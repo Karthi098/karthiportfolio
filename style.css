@@ -1,0 +1,161 @@
+/* Body with animated gradient background */
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(-45deg, #007bff, #00c6ff, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Navbar animation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    animation: slideDown 1s ease;
+}
+
+/* Slide down animation */
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+nav .logo {
+    color: white;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+/* Menu hover animation */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00c6ff;
+    transform: scale(1.1);
+}
+
+/* Section animation */
+.section {
+    padding: 50px;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Skills animation */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+/* Skill hover animation */
+.skill:hover {
+    transform: scale(1.2);
+    background: #00c6ff;
+}
+
+/* Project card animation */
+.project-card {
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 0 10px gray;
+    transition: transform 0.3s;
+}
+
+/* Project hover effect */
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Input animation */
+input, textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus, textarea:focus {
+    box-shadow: 0 0 10px #007bff;
+}
+
+/* Button animation */
+button {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background: #00c6ff;
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 10px;
+    animation: fadeIn 3s ease;
+}

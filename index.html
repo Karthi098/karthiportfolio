@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Karthi Portfolio</title>
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+/* Body */
+body{
+    background: linear-gradient(to right,#007bff,#00c6ff);
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+}
+
+/* Home Section */
+.home{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px;
+}
+
+/* Left content */
+.home-text{
+    max-width:500px;
+}
+
+.home-text h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.home-text p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* Button */
+.btn{
+    padding:12px 25px;
+    border:none;
+    background:white;
+    color:#007bff;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#f0f0f0;
+}
+
+/* Profile image */
+.profile-pic{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+/* Section */
+.section{
+    padding:60px;
+    background:white;
+    color:black;
+}
+
+/* Skills */
+.skill{
+    margin:15px 0;
+}
+
+.bar{
+    width:100%;
+    height:20px;
+    background:#ddd;
+    border-radius:10px;
+}
+
+.progress{
+    height:100%;
+    background:#007bff;
+    border-radius:10px;
+}
+
+/* Projects */
+.projects{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+}
+
+/* Contact */
+.contact input,
+.contact textarea{
+    width:300px;
+    padding:10px;
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+
+<div class="logo">KARTHI</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Home -->
+<section class="home">
+
+<div class="home-text">
+
+<h1>Hello, I'm KARTHI</h1>
+
+<p id="typing"></p>
+
+<button class="btn" onclick="downloadResume()">Download Resume</button>
+
+</div>
+
+<img src="C:\Users\GOWTHAM\Pictures\karthi\Picsart_23-03-28_23-27-35-797 - Copy.jpg" class="profile-pic">
+
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a Computer Science student and passionate Web Developer.  
+I have skills in Java, HTML, CSS, JavaScript and SQL.  
+I build websites and software applications.
+</p>
+
+</section>
+
+<!-- Skills -->
+<section class="section" id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill">
+HTML
+<div class="bar">
+<div class="progress" style="width:90%"></div>
+</div>
+</div>
+
+<div class="skill">
+CSS
+<div class="bar">
+<div class="progress" style="width:85%"></div>
+</div>
+</div>
+
+<div class="skill">
+JavaScript
+<div class="bar">
+<div class="progress" style="width:80%"></div>
+</div>
+</div>
+
+<div class="skill">
+Java
+<div class="bar">
+<div class="progress" style="width:88%"></div>
+</div>
+</div>
+
+</section>
+
+<!-- Projects -->
+<section class="section" id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Library System</h3>
+<p>Java project to manage books.</p>
+</div>
+
+<div class="card">
+<h3>Doctor Appointment</h3>
+<p>Online doctor booking system.</p>
+</div>
+
+<div class="card">
+<h3>Text Editor</h3>
+<p>Online text editor using JS.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+<section class="section contact" id="contact">
+
+<h2>Contact</h2>
+
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<textarea placeholder="Message"></textarea><br>
+
+<button class="btn" onclick="sendMessage()">Send</button>
+
+</section>
+
+<footer>
+
+© 2026 KARTHI Portfolio
+
+</footer>
+
+<script>
+
+/* typing effect */
+let text="Web Developer | Java Programmer | Student";
+let i=0;
+
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,100);
+}
+}
+
+typing();
+
+/* Resume */
+function downloadResume(){
+alert("Resume download started");
+}
+
+/* contact */
+function sendMessage(){
+alert("Message sent successfully");
+}
+
+</script>
+
+</body>
+</html>
